@@ -34,33 +34,5 @@
 
 ---
 
-### Languages and Tools
-<img align="left" alt="C++" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"/>
-
-<img align="left" alt="Django" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"/>
-
-<img align="left" alt="Express" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"/>
-
-<img align="left" alt="Linux" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"/>
-
-<img align="left" alt="NestJS" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"/>
-
-<img align="left" alt="NextJS" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"/>
-
-<img align="left" alt="PostgreSQL" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg"/>
-
-<img align="left" alt="React" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg"/>
-
-<img align="left" alt="SQLite" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg"/>
-
-<img align="left" alt="Tailwind CSS" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"/>
-
-<img align="left" alt="TypeScript" width="30px" style="padding-right:15px; vertical-align: middle;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
-
-<br><br><br>
-
----
-
-<br>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=raphaelmenyawovor&" alt="raphaelmenyawovor" /></p>
